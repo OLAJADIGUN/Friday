@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: DM sans-serif
+}
+.navbar{
+    background-color: black;
+    display: flex
+    justify-content: space-between;
+    padding: 20px 50px;
+    text-align: center;
+  }
+  .navbar img{
+    width: 150px;
+    margin-left: 30px;  
+  } 
+  .nav-links li{
+    /* display: inline-block; */
+    color: white;
+    margin: 0px 20px; gap:;
+    display: flex;
+ }
+ .nav-links li a
+ {
+    color: white;
+    text-decoration: none;
+ }
